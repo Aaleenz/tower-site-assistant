@@ -1,0 +1,22 @@
+# CPU-only torch (much smaller than the default GPU build on Linux hosts)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+streamlit>=1.40                # web app (app.py)
+langchain>=1.0,<2
+langchain-classic>=1.0,<2      # AgentExecutor
+langchain-core>=1.0,<2
+langchain-google-genai>=4,<5
+langchain-text-splitters>=1.0,<2
+langchain-ollama>=1.0,<2      # optional local LLM provider (LLM_PROVIDER=ollama)
+langgraph>=1.0,<2
+sentence-transformers>=3
+rank-bm25>=0.2.2
+numpy
+pandas
+pillow
+pytesseract                    # requires the Tesseract binary (system install)
+matplotlib
+ipykernel
+nbformat
+nbclient
+mcp>=1.0                       # optional: read-only MCP server (mcp_server.py)
